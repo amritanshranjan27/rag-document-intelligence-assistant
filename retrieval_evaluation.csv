@@ -1,0 +1,7 @@
+question,precision_at_k,recall_at_k,mrr,retrieval_time_seconds
+What is machine learning?,1.0,1.0,1.0,0.148299208998651
+What is overfitting?,1.0,1.0,1.0,0.013274625000121887
+Explain logistic regression.,0.3333333333333333,1.0,1.0,0.010132416999113047
+Explain supervised learning algorithms.,0.3333333333333333,1.0,0.3333333333333333,0.012977624999621185
+What are precision and recall?,0.3333333333333333,1.0,1.0,0.01402987499932351
+How can retrieval quality be evaluated?,1.0,1.0,1.0,0.014072959000259289
